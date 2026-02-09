@@ -1,0 +1,70 @@
+<header id="site-header" class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+  <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4" aria-label="Primary">
+    <a href="#top" class="text-xl font-semibold tracking-tight text-slate-900">Corezent</a>
+
+    <div class="hidden items-center gap-8 lg:flex">
+      <div class="relative" data-dropdown>
+        <button
+          id="services-toggle"
+          class="flex items-center gap-1 text-sm font-medium text-slate-700 hover:text-slate-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600/40"
+          aria-haspopup="true"
+          aria-expanded="false"
+          aria-controls="services-menu"
+        >
+          Services
+          <span class="text-xs">?</span>
+        </button>
+        <div
+          id="services-menu"
+          class="absolute left-0 top-full z-10 mt-3 hidden w-64 rounded-lg border border-slate-200 bg-white p-3 shadow-lg"
+          role="menu"
+          aria-hidden="true"
+        >
+          <a class="block rounded-md px-3 py-2 text-sm text-slate-700 hover:bg-slate-50" href="#services" role="menuitem" data-nav-link>Application Engineering</a>
+          <a class="block rounded-md px-3 py-2 text-sm text-slate-700 hover:bg-slate-50" href="#services" role="menuitem" data-nav-link>Cloud & DevOps</a>
+          <a class="block rounded-md px-3 py-2 text-sm text-slate-700 hover:bg-slate-50" href="#services" role="menuitem" data-nav-link>Cybersecurity</a>
+          <a class="block rounded-md px-3 py-2 text-sm text-slate-700 hover:bg-slate-50" href="#services" role="menuitem" data-nav-link>Data & AI</a>
+        </div>
+      </div>
+      <a class="text-sm font-medium text-slate-700 hover:text-slate-900" href="#industries" data-nav-link>Industries</a>
+      <a class="text-sm font-medium text-slate-700 hover:text-slate-900" href="#case-studies" data-nav-link>Case Studies</a>
+      <a class="text-sm font-medium text-slate-700 hover:text-slate-900" href="#insights" data-nav-link>Insights</a>
+      <a class="text-sm font-medium text-slate-700 hover:text-slate-900" href="#careers" data-nav-link>Careers</a>
+      <a class="rounded-md bg-blue-700 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600/40" href="#contact" data-nav-link>Contact</a>
+    </div>
+
+    <button
+      id="mobile-toggle"
+      class="lg:hidden rounded-md border border-slate-200 px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600/40"
+      aria-controls="mobile-drawer"
+      aria-expanded="false"
+      aria-label="Open navigation"
+    >
+      Menu
+    </button>
+  </nav>
+
+  <div id="mobile-overlay" class="fixed inset-0 hidden bg-slate-900/30"></div>
+  <div
+    id="mobile-drawer"
+    class="fixed right-0 top-0 h-full w-80 translate-x-full bg-white p-6 shadow-xl transition-transform lg:hidden"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Mobile navigation"
+  >
+    <div class="flex items-center justify-between">
+      <span class="text-lg font-semibold text-slate-900">Corezent</span>
+      <button id="mobile-close" class="rounded-md border border-slate-200 px-2 py-1 text-sm text-slate-700 hover:bg-slate-50" aria-label="Close navigation">
+        Close
+      </button>
+    </div>
+    <div class="mt-6 flex flex-col gap-3">
+      <a class="text-sm font-medium text-slate-700 hover:text-slate-900" href="#services" data-nav-link>Services</a>
+      <a class="text-sm font-medium text-slate-700 hover:text-slate-900" href="#industries" data-nav-link>Industries</a>
+      <a class="text-sm font-medium text-slate-700 hover:text-slate-900" href="#case-studies" data-nav-link>Case Studies</a>
+      <a class="text-sm font-medium text-slate-700 hover:text-slate-900" href="#insights" data-nav-link>Insights</a>
+      <a class="text-sm font-medium text-slate-700 hover:text-slate-900" href="#careers" data-nav-link>Careers</a>
+      <a class="text-sm font-medium text-blue-700 hover:text-blue-800" href="#contact" data-nav-link>Contact</a>
+    </div>
+  </div>
+</header>
